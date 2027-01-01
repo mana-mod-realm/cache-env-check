@@ -12,3 +12,5 @@ fn main() -> std::io::Result<()> {
     fs::write("report.csv.tmp", rows.join("\n") + "\n")?;
     fs::rename("report.csv.tmp", "report.csv")
 }
+#[allow(dead_code)]
+fn trim_newlines(s: &str) -> &str { s.trim_end_matches(['\r', '\n']) }
