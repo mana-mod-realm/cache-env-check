@@ -1,0 +1,1 @@
+Validates HTTP cache dotenv files matched by a directory glob and writes sorted CSV results via an atomic temporary file rename.
